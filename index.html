@@ -4,7 +4,7 @@
   // Never guess a source when neither is available.
   function incomingSource(search, referrer) {
     const params = new URLSearchParams(search);
-    for (const key of ['utm_source', 'ref', 'src', 'source', 'utm_campaign']) {
+    for (const key of ['utm_source', 'ref', 'src', 'source']) {
       const value = (params.get(key) || '').trim();
       if (/^[a-zA-Z0-9][a-zA-Z0-9_.-]{0,79}$/.test(value)) return value;
     }
